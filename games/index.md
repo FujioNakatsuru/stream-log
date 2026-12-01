@@ -7,6 +7,7 @@ Entries are organized by year.
 - [List](List.md)
 
 ## Years
+- [2027](2027.md)
 - [2026](2026.md)
 - [2025](2025.md)
 - [2024](2024.md)
