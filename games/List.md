@@ -16,11 +16,8 @@
 - Chants of Sennaar
 - CONTROL
 - Enotria: The Last Song
-- Fallout 76
 - Forza Horizon 6
 - gen ATLAS
-- Grand Theft Auto VI
-- GUNDAM ROGUE ORBIT
 - HEAVY RAIN -心の軋むとき-
 - Homebody
 - ILL
@@ -39,7 +36,6 @@
 - Red Dead Redemption II
 - The Renovator: Origins
 - Return of the Obra Dinn
-- Rez Infinite
 - Sherlock Holmes: Chapter One
 - Sherlock Holmes: The Awakened
 - Sherlock Holmes: Crimes and Punishments
@@ -68,4 +64,3 @@
 - 風ノ旅ビト
 - 紅の砂漠
 - 善人シボウデス
-- 忘れられた都市 - The Forgotten City
