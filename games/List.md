@@ -5,6 +5,7 @@
 - A Plague Tale: REQUIEM
 - ABZU
 - ARMORED CORE VI
+- ARMORED CORE PRISONER’S VIGIL
 - Alisa
 - Best Served Cold
 - Bloodborne
